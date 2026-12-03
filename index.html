@@ -103,7 +103,8 @@ button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit
 .t-bubble b{display:block;font-size:17px;color:#b1352a;font-weight:400;}
 .t-bottom{flex:0 0 auto;padding:8px 18px calc(10px + var(--sab));}
 .t-start{min-height:70px;font-size:22px;border-radius:19px;}
-.t-foot{margin:6px 0 0;text-align:center;font-size:8.5px;color:#e8d3ad;opacity:.85;}
+.t-foot{margin:7px auto 0;max-width:32em;padding:0 6px;text-align:center;font-size:9.5px;line-height:1.45;
+  color:#e8d3ad;opacity:.85;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;}
 
 /* ---------- 카운터 ---------- */
 .hud{flex:0 0 auto;display:flex;gap:5px;align-items:center;padding:8px 9px 5px;z-index:30;}
@@ -428,7 +429,7 @@ button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit
       <button class="btn t-start" id="titleStart" data-act="start">영업 시작<small>한 손님씩, 주문서 한 장씩</small></button>
       <button class="btn t-cont" id="titleCont" data-act="continue" style="display:none">이어하기<small>저장된 영업을 이어서</small></button>
       <button class="t-reset" id="titleReset" data-act="newgame" style="display:none">새로 시작</button>
-      <p class="t-foot">팬메이드 시안 - 원작 나가노/치이카와 제작위원회</p>
+      <p class="t-foot">본 게임은 원작(나가노 / 치이카와 제작위원회)과 무관한 비공식·비영리 팬게임입니다. 문제가 될 시 즉시 삭제하겠습니다.</p>
     </div>
   </div>
 </section>
